@@ -12,7 +12,7 @@ pipeline {
     stages {
         stage('GitHub Source Code Checkout') {
             steps {
-                git branch: 'master', url: 'https://github.com/sohamburhan/Devops_lab_assignment.git'
+                git branch: 'master', url: 'https://github.com/SOHAM774-CODER/Devops_lab_assignment.git'
             }
         }
 
