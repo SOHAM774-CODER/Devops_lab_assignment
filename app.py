@@ -16,3 +16,4 @@ class Handler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     server = HTTPServer(("0.0.0.0", 8000), Handler)
     server.serve_forever()
+# v2 endpoint update
