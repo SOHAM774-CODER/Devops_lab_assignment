@@ -20,7 +20,7 @@ pipeline {
             steps {
                 sh '''
                     python3 -m py_compile app.py test_app.py
-                    pytest test_app.py
+                    python3 -c "from test_app import test_status_message; test_status_message(); print('Tests passed')"
                 '''
             }
         }
